@@ -1,8 +1,8 @@
 class Zsign < Formula
   desc "Cross-platform codesigning tool for iOS apps"
   homepage "https://github.com/zhlynn/zsign"
-  url "https://github.com/zhlynn/zsign/archive/refs/tags/v1.0.9.tar.gz"
-  sha256 "d2fb8dc6d5460aa41af26bb5acf6b893a262913494b70be5268b5e734f5462a5"
+  url "https://github.com/zhlynn/zsign/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "cf6763be9bbce3a64d34d6bce8a36232af6353b02640ef0ae12b7b8dfd6c54fa"
   license "MIT"
   head "https://github.com/zhlynn/zsign.git", branch: "master"
 
